@@ -1,14 +1,17 @@
-# BE_5210_Toy_Accessibility_Rewire
-The project aims to make an electronic bunny toy more accessible for children with limited mobility through rewiring the exisitng internal circuitry to to include large buttons. The final design also included additional function, moving the rabbit both backwards and forward through the use of an H-bridge.  
+# An accessible controller for a motorized toy
 
-## Tools
-- Arduino microcontroller
-- Sensors (force and flex) + circuitry (H-bridge)
-- Soldering
-- Rapid prototyping (CAD, laser cutting, 3D printing)
+**BE 5210 · Assistive technology · Arduino and electronics**
 
+How could a child with limited mobility operate a motorized rabbit using a larger, easier-to-reach control?
 
-## What I Learned
-### Designing for Users
-- To successfully design for the indended user, I had to consider the users' needs. This included things such as the size of the controls, material choice with both strength in case of drops and cost, and  
-  
+I rewired the toy’s internal circuitry to accept large external buttons. An H-bridge made it possible to reverse the motor, giving the user control over both forward and backward movement.
+
+## Design decisions
+
+- **Physical access.** Button size and placement were central to the design. A control has to be reachable and easy to activate for the intended user.
+- **Motor control.** Reversing the polarity across the motor let the same mechanism drive in either direction.
+- **Enclosure.** I considered how material choice would affect cost and durability if the controller were dropped.
+
+## Tools and prototyping
+
+I worked with an Arduino, force and flex sensors, an H-bridge, and soldered circuits. The fabrication work included CAD, laser cutting and 3D printing.
